@@ -36,8 +36,7 @@ public class MarketStatusService {
             "2025-05-01", // Maharashtra Day
             "2025-08-15", // Independence Day
             "2025-08-27", // Ganesh Chaturthi
-            "2025-10-02", // Mahatma Gandhi Jayanti
-            "2025-10-02", // Dussehra
+            "2025-10-02", // Mahatma Gandhi Jayanti / Dussehra
             "2025-10-20", // Diwali - Laxmi Pujan
             "2025-10-21", // Diwali - Balipratipada
             "2025-11-05", // Prakash Gurpurb Sri Guru Nanak Dev Ji
